@@ -792,7 +792,7 @@ button { font: inherit; color: inherit; }
 <div class="page">
   <header class="masthead">
     <h1>Syömään Sanyassa</h1>
-    <p>23 ravintolaa, joissa pääosassa on jokin muu kuin merenelävät. Etäisyydet on mitattu majoituksestamme Sunny Baysta, lähin ensin.</p>
+    <p>23 ravintolaa, joissa pääosassa on jokin muu kuin merenelävät. Etäisyydet on mitattu majoituksestamme Yalong Bayssa.</p>
   </header>
 
   <div class="layout">
@@ -809,8 +809,8 @@ button { font: inherit; color: inherit; }
   <section class="notes">
     <h2>Hyvä tietää</h2>
     <ul>
-      <li>Kilometrit ovat linnuntietä. Sunny Bay on vuoren takana, joten ajomatka on selvästi pidempi. Ajoajat ovat arvioita, tarkista ne Didistä tai Amapista.</li>
-      <li>Merkkien paikat voivat heittää muutamia satoja metrejä. Navigoi kiinankielisellä nimellä: nappi avaa haun Amapissa.</li>
+      <li>Kilometrit ovat linnuntietä, ja ajomatka on yleensä selvästi pidempi. Ajoajat ovat arvioita, tarkista ne Didistä tai Amapista.</li>
+      <li>Merkkien paikat ovat likimääräisiä. Navigoi kiinankielisellä nimellä: nappi avaa haun Amapissa.</li>
       <li>Kookoskana- ja etikkapatapaikoissa lisukkeissa on usein katkarapupullia ja mustekalaa. Valitse lisukkeiksi naudanliha ja kasvikset.</li>
       <li>Kartalta puuttuvat Tai Qiong Zao Po Cu (hapan etikkapata, Yalong Bay) ja Grandma Hu Hainan Food Stall (Sanya Bay), koska niiden tarkkaa sijaintia ei löytynyt.</li>
     </ul>
@@ -827,68 +827,68 @@ button { font: inherit; color: inherit; }
 </script>
 <script>
 (function () {
-  var HOME = { lat: 18.1903, lng: 109.6098 };
+  var HOME = { lat: 18.223731, lng: 109.607752 };
 
   var AREAS = [
-    { id: 'sunny',     name: 'Sunny Bay',   color: '#b7791f', drive: 'kävellen' },
-    { id: 'yalong',    name: 'Yalong Bay',  color: '#0f766e', drive: 'noin 15–20 min autolla' },
-    { id: 'dadonghai', name: 'Dadonghai',   color: '#c2410c', drive: 'noin 35–40 min autolla' },
-    { id: 'city',      name: 'Keskusta',    color: '#7c3a8a', drive: 'noin 40–50 min autolla' },
-    { id: 'sanyabay',  name: 'Sanya Bay',   color: '#1d5fa8', drive: 'noin 50–60 min autolla' },
-    { id: 'haitang',   name: 'Haitang Bay', color: '#3f7d20', drive: 'noin 40–55 min autolla' }
+    { id: 'yalong',    name: 'Yalong Bay',  color: '#0f766e', drive: 'noin 5–15 min autolla' },
+    { id: 'sunny',     name: 'Sunny Bay',   color: '#b7791f', drive: 'noin 10–15 min autolla' },
+    { id: 'dadonghai', name: 'Dadonghai',   color: '#c2410c', drive: 'noin 25–35 min autolla' },
+    { id: 'city',      name: 'Keskusta',    color: '#7c3a8a', drive: 'noin 30–40 min autolla' },
+    { id: 'sanyabay',  name: 'Sanya Bay',   color: '#1d5fa8', drive: 'noin 40–50 min autolla' },
+    { id: 'haitang',   name: 'Haitang Bay', color: '#3f7d20', drive: 'noin 35–50 min autolla' }
   ];
 
   var PLACES = [
-    { a: 'sunny', n: 'Tea House, Park Hyatt', zh: '三亚太阳湾柏悦酒店·茶苑', kw: '三亚太阳湾柏悦酒店 茶苑', lat: 18.19041, lng: 109.605934,
+    { a: 'sunny', n: 'Tea House, Park Hyatt', zh: '三亚太阳湾柏悦酒店·茶苑', kw: '三亚太阳湾柏悦酒店 茶苑', lat: 18.19224, lng: 109.60199,
       d: 'Kantonilainen, Black Pearl -timantti 2025 ja 2026. Talon bravuuri on rapea kyyhky. Varaa pöytä etukäteen.' },
 
-    { a: 'yalong', n: 'Ming Xuan, St. Regis', zh: '三亚亚龙湾瑞吉度假酒店·铭轩中餐厅', kw: '三亚亚龙湾瑞吉度假酒店 铭轩中餐厅', lat: 18.223104, lng: 109.61242,
-      d: 'Kantonilainen hotelliravintola.' },
-    { a: 'yalong', n: 'Man Ho, Marriott Yalong Bay', zh: '三亚亚龙湾万豪度假酒店·万豪中餐厅', kw: '三亚亚龙湾万豪度假酒店 万豪中餐厅', lat: 18.226362, lng: 109.63112,
+    { a: 'yalong', n: 'Ming Xuan, St. Regis', zh: '三亚亚龙湾瑞吉度假酒店·铭轩中餐厅', kw: '三亚亚龙湾瑞吉度假酒店 铭轩中餐厅', lat: 18.21870, lng: 109.61260,
+      d: 'Lähin ravintola. Kantonilainen hotelliravintola St. Regisissä, majoituksen naapurissa.' },
+    { a: 'yalong', n: 'Man Ho, Marriott Yalong Bay', zh: '三亚亚龙湾万豪度假酒店·万豪中餐厅', kw: '三亚亚龙湾万豪度假酒店 万豪中餐厅', lat: 18.22819, lng: 109.62715,
       d: 'Kantonilainen ja hainanilainen hotelliravintola.' },
-    { a: 'yalong', n: 'Lizhu Hainan Private Kitchen', zh: '黎竹海南私房菜', kw: '黎竹海南私房菜 亚龙湾', lat: 18.2285089, lng: 109.630803,
+    { a: 'yalong', n: 'Lizhu Hainan Private Kitchen', zh: '黎竹海南私房菜', kw: '黎竹海南私房菜 亚龙湾', lat: 18.23034, lng: 109.62684,
       d: 'Hainanilainen: Wenchang-kana, Tengqiao-ribsit ja kookosriisi.' },
-    { a: 'yalong', n: 'Thai Restaurant, Mangrove Tree Resort', zh: '三亚亚龙湾红树林度假酒店·泰餐厅', kw: '三亚亚龙湾红树林度假酒店 泰餐厅', lat: 18.229378, lng: 109.638731,
+    { a: 'yalong', n: 'Thai Restaurant, Mangrove Tree Resort', zh: '三亚亚龙湾红树林度假酒店·泰餐厅', kw: '三亚亚龙湾红树林度假酒店 泰餐厅', lat: 18.23120, lng: 109.63475,
       d: 'Thaimaalainen.' },
-    { a: 'yalong', n: 'Baihuagu-ostoskatu', zh: '亚龙湾百花谷商业街', kw: '亚龙湾百花谷', lat: 18.23131, lng: 109.642899,
+    { a: 'yalong', n: 'Baihuagu-ostoskatu', zh: '亚龙湾百花谷商业街', kw: '亚龙湾百花谷', lat: 18.23312, lng: 109.63891,
       d: 'Yalong Bayn ravintola- ja katuruokakeskittymä. Hyvä paikka, kun kaikki haluavat eri ruokaa.' },
-    { a: 'yalong', n: 'Diadiade Coconut Chicken', zh: '嗲嗲的椰子鸡(亚龙湾店)', kw: '嗲嗲的椰子鸡 亚龙湾', lat: 18.23651, lng: 109.65446,
+    { a: 'yalong', n: 'Diadiade Coconut Chicken', zh: '嗲嗲的椰子鸡(亚龙湾店)', kw: '嗲嗲的椰子鸡 亚龙湾', lat: 18.23831, lng: 109.65045,
       d: 'Lähin kookoskanapata: Wenchang-kana tuoreessa kookosvedessä. Sama ketju kuin Haitang 68:n Chicken inside Coconut.' },
 
-    { a: 'dadonghai', n: 'Dolphin Sports Bar & Grill', zh: '海豚西餐酒吧', kw: '海豚西餐酒吧 大东海', lat: 18.224758, lng: 109.52339,
+    { a: 'dadonghai', n: 'Dolphin Sports Bar & Grill', zh: '海豚西餐酒吧', kw: '海豚西餐酒吧 大东海', lat: 18.22648, lng: 109.51933,
       d: 'Länsimainen pubi: burgerit, pizzat ja salaatit.' },
-    { a: 'dadonghai', n: 'Coco Love ja Cuxiaoye', zh: '珠江花园酒店内(大东海)', kw: '三亚珠江花园酒店', lat: 18.22, lng: 109.5195, approx: true,
+    { a: 'dadonghai', n: 'Coco Love ja Cuxiaoye', zh: '珠江花园酒店内(大东海)', kw: '三亚珠江花园酒店', lat: 18.22000, lng: 109.51950, approx: true,
       d: 'Kaksi paikkaa Zhujiang Garden -hotellin yhteydessä: kookoskana sekä puolitettu pata, jossa on kookoskana ja etikkaliemi. Merinäköala.' },
 
-    { a: 'city', n: 'Yexiaoji', zh: '椰小鸡·椰子鸡', kw: '椰小鸡 椰子鸡', lat: 18.2327574, lng: 109.5117292,
+    { a: 'city', n: 'Yexiaoji', zh: '椰小鸡·椰子鸡', kw: '椰小鸡 椰子鸡', lat: 18.23444, lng: 109.50763,
       d: 'Kookoskanapata, liemi kolmesta tuoreesta kookoksesta.' },
-    { a: 'city', n: 'Baoluo-nuudelit', zh: '抱罗粉(河西路34号)', kw: '抱罗粉 河西路34号', lat: 18.238669, lng: 109.509415,
+    { a: 'city', n: 'Baoluo-nuudelit', zh: '抱罗粉(河西路34号)', kw: '抱罗粉 河西路34号', lat: 18.24035, lng: 109.50531,
       d: 'Halpa hainanilainen riisinuudelipaikka First Marketin vieressä.' },
-    { a: 'city', n: 'Haiya Restaurant', zh: '海亚餐厅(新风街138号)', kw: '海亚餐厅 新风街', lat: 18.252665, lng: 109.516118,
+    { a: 'city', n: 'Haiya Restaurant', zh: '海亚餐厅(新风街138号)', kw: '海亚餐厅 新风街', lat: 18.25437, lng: 109.51203,
       d: 'Perinteinen hainanilainen kotiruoka, Wenchang-kana.' },
 
-    { a: 'sanyabay', n: 'Qiongxiangge', zh: '琼乡阁海南菜(三亚湾店)', kw: '琼乡阁海南菜 三亚湾店', lat: 18.26916, lng: 109.48766,
+    { a: 'sanyabay', n: 'Qiongxiangge', zh: '琼乡阁海南菜(三亚湾店)', kw: '琼乡阁海南菜 三亚湾店', lat: 18.27079, lng: 109.48349,
       d: 'Hainanilainen keittiö: Wenchang-kana, ribsit, kookosriisi.' },
-    { a: 'sanyabay', n: 'Casa Mia', zh: '三亚湾路88号', kw: 'Casamia 三亚湾路88号', lat: 18.2686907, lng: 109.4855045,
+    { a: 'sanyabay', n: 'Casa Mia', zh: '三亚湾路88号', kw: 'Casamia 三亚湾路88号', lat: 18.27031, lng: 109.48133,
       d: 'Italialainen: pizza, tuorepasta ja pihvit. Sisäänkäynti on portaiden yläpäässä ja kylttiä on vaikea huomata.' },
-    { a: 'sanyabay', n: 'Lijia Restaurant', zh: '揽海听涛 1-3', kw: '揽海听涛', lat: 18.28161, lng: 109.49409,
+    { a: 'sanyabay', n: 'Lijia Restaurant', zh: '揽海听涛 1-3', kw: '揽海听涛', lat: 18.28326, lng: 109.48994,
       d: 'Kiinalainen yleisravintola, illallisaikaan jonoa. Listalla on myös kalaruokia.' },
-    { a: 'sanyabay', n: 'Diadiade Coconut Chicken, Sanya Bay', zh: '嗲嗲的椰子鸡(三亚湾店)', kw: '嗲嗲的椰子鸡 三亚湾店', lat: 18.2873618, lng: 109.4468706,
+    { a: 'sanyabay', n: 'Diadiade Coconut Chicken, Sanya Bay', zh: '嗲嗲的椰子鸡(三亚湾店)', kw: '嗲嗲的椰子鸡 三亚湾店', lat: 18.28889, lng: 109.44261,
       d: 'Kookoskanapata. Sama ketju kuin Yalong Bayssa, joten tänne asti ei tarvitse ajaa sen takia.' },
 
-    { a: 'haitang', n: 'Green House, 1 Hotel', zh: '三亚海棠湾阳光壹酒店·绿房子', kw: '三亚海棠湾阳光壹酒店 绿房子', lat: 18.29707, lng: 109.72123,
+    { a: 'haitang', n: 'Green House, 1 Hotel', zh: '三亚海棠湾阳光壹酒店·绿房子', kw: '三亚海棠湾阳光壹酒店 绿房子', lat: 18.29877, lng: 109.71709,
       d: 'Hainanilainen hotelliravintola.' },
-    { a: 'haitang', n: 'Chop House, Rosewood', zh: '三亚保利瑰丽酒店·Chop House', kw: '三亚保利瑰丽酒店', lat: 18.3238936, lng: 109.7309652,
+    { a: 'haitang', n: 'Chop House, Rosewood', zh: '三亚保利瑰丽酒店·Chop House', kw: '三亚保利瑰丽酒店', lat: 18.32560, lng: 109.72682,
       d: 'Pihviravintola 13. kerroksessa: avotulella grillattua australialaista wagyua.' },
-    { a: 'haitang', n: 'Haitang 68 Global Food Street', zh: '海棠68环球美食街', kw: '海棠68环球美食街', lat: 18.3439, lng: 109.7376,
+    { a: 'haitang', n: 'Haitang 68 Global Food Street', zh: '海棠68环球美食街', kw: '海棠68环球美食街', lat: 18.34560, lng: 109.73345,
       d: 'Samassa rakennuksessa Chicken inside Coconut (kookoskana, usein jonoa), Yexiaoji ja Lizhu.' },
-    { a: 'haitang', n: 'Bread Street Kitchen, Atlantis', zh: '三亚亚特兰蒂斯酒店·Bread Street Kitchen', kw: '三亚亚特兰蒂斯酒店 Bread Street Kitchen', lat: 18.35707, lng: 109.74439,
+    { a: 'haitang', n: 'Bread Street Kitchen, Atlantis', zh: '三亚亚特兰蒂斯酒店·Bread Street Kitchen', kw: '三亚亚特兰蒂斯酒店 Bread Street Kitchen', lat: 18.35877, lng: 109.74023,
       d: 'Gordon Ramsayn brittiläinen ravintola. Beef Wellington on talon ykkösannos.' },
-    { a: 'haitang', n: 'Beach Barbacoa ja The Jade Egret, EDITION', zh: '三亚艾迪逊酒店', kw: '三亚艾迪逊酒店', lat: 18.3651668, lng: 109.7455768,
+    { a: 'haitang', n: 'Beach Barbacoa ja The Jade Egret, EDITION', zh: '三亚艾迪逊酒店', kw: '三亚艾迪逊酒店', lat: 18.36687, lng: 109.74142,
       d: 'Kookoshiiligrilli rannalla ja länsimainen ravintola merinäköalaterassilla.' },
-    { a: 'haitang', n: 'Yan Jiang, CDF Mall', zh: '沿江鸡饭店(三亚国际免税城二期 L2-38)', kw: '沿江鸡饭店 三亚国际免税城', lat: 18.3724875, lng: 109.7506071,
+    { a: 'haitang', n: 'Yan Jiang, CDF Mall', zh: '沿江鸡饭店(三亚国际免税城二期 L2-38)', kw: '沿江鸡饭店 三亚国际免税城', lat: 18.37419, lng: 109.74645,
       d: 'Hainanilainen kanariisi. Perustettu 1936, Wenchang-kana on palkittu.' },
-    { a: 'haitang', n: 'Aqua, InterContinental', zh: '三亚海棠湾洲际度假酒店·Aqua', kw: '三亚海棠湾洲际度假酒店', lat: 18.373017, lng: 109.75359,
+    { a: 'haitang', n: 'Aqua, InterContinental', zh: '三亚海棠湾洲际度假酒店·Aqua', kw: '三亚海棠湾洲际度假酒店', lat: 18.37472, lng: 109.74943,
       d: 'Akvaarioravintola, jossa syödään buffetista kalojen ja kilpikonnien uidessa ikkunan takana. Buffetissa on myös mereneläviä.' }
   ];
 
@@ -920,7 +920,7 @@ button { font: inherit; color: inherit; }
   var homeMarker = L.marker([HOME.lat, HOME.lng], {
     icon: L.divIcon({ className: '', html: '<div class="homepin"></div>', iconSize: [22, 22], iconAnchor: [11, 11] }),
     zIndexOffset: 1000, title: 'Majoitus'
-  }).addTo(map).bindPopup('<strong>Majoitus</strong><small>Sunny Bay, Taiyangwan Road. Sijainti noin.</small>');
+  }).addTo(map).bindPopup('<strong>Majoitus</strong><small>Yuanyang Shanhai, Yalong Bay</small>');
 
   var markers = PLACES.map(function (p) {
     var ar = area(p.a);
